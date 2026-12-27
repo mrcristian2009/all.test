@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="it"><head><link rel="icon" href="data:,"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>all.test — MRCRISTIAN</title><style>
+/* MRCRISTIAN COPYRIGHT — Lumen 3.0 visual system */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{color-scheme:dark;--bg:#08090d;--panel:rgba(23,25,34,.72);--line:rgba(255,255,255,.085);--text:#f5f5f7;--muted:#898c9a;--accent:#ff3b6b;--radius:26px;font-family:'DM Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;background:var(--bg);color:var(--text);font-size:14px;line-height:1.5;overflow-x:hidden;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,[tabindex]:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:4px}.hidden{display:none!important}.ambient{position:fixed;z-index:-1;pointer-events:none;border-radius:50%;filter:blur(100px);opacity:.19;transition:background 1s}.ambient-a{width:440px;height:440px;top:70px;left:calc(50% - 390px);background:var(--accent)}.ambient-b{width:360px;height:360px;right:-180px;top:540px;background:#5144bb;opacity:.12}.app-shell{max-width:1080px;margin:auto;padding:0 34px}.topbar{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.055)}.wordmark{text-decoration:none;color:var(--text);display:flex;align-items:center;gap:9px;font:800 23px Manrope,sans-serif;letter-spacing:-1.4px}.brand-mark{color:var(--accent);font-size:25px;filter:drop-shadow(0 0 10px var(--accent));animation:mark-spin 18s linear infinite}.brand-dot{color:var(--accent)}.top-actions{display:flex;align-items:center;gap:12px}.connection-pill{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:rgba(255,255,255,.035);border-radius:99px;padding:8px 13px;color:var(--muted);font-size:12px}.status-dot,.live-label i{width:7px;height:7px;border-radius:50%;background:#777;display:inline-block}.connection-pill.on{color:#e9fff2}.connection-pill.on .status-dot{background:#48d99a;box-shadow:0 0 12px #48d99a}.connection-pill.busy .status-dot{background:#ffc46b;animation:pulse 1s infinite}.icon-button{width:36px;height:36px;border:1px solid var(--line);border-radius:50%;background:rgba(255,255,255,.045);font-size:19px;transition:.25s}.icon-button:hover{background:rgba(255,255,255,.12);transform:rotate(12deg)}main{padding-bottom:30px}.hero{padding:62px 0 32px;animation:rise .8s both}.eyebrow,.section-kicker{font-size:10px;letter-spacing:2px;color:#a0a2af;font-weight:700}.eyebrow{display:flex;align-items:center;gap:10px}.eyebrow-line{width:25px;height:1px;background:var(--accent)}h1,h2,p{margin-top:0}.hero h1{font:700 clamp(38px,6vw,64px)/1.06 Manrope,sans-serif;letter-spacing:-3.5px;margin:17px 0 10px}.hero h1 span{background:linear-gradient(100deg,#fff 10%,#aeb0bd 55%,var(--accent));background-clip:text;-webkit-background-clip:text;color:transparent}.hero-copy{color:var(--muted);font-size:15px}.glass-card{background:linear-gradient(145deg,rgba(255,255,255,.065),rgba(255,255,255,.018));border:1px solid var(--line);box-shadow:0 22px 80px rgba(0,0,0,.22),inset 0 1px rgba(255,255,255,.035);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px)}.control-card{border-radius:30px;padding:27px 32px 28px;position:relative;overflow:hidden;animation:rise .8s .1s both}.control-card:before{content:"";position:absolute;inset:-1px;background:radial-gradient(ellipse at 50% 45%,color-mix(in srgb,var(--accent) 12%,transparent),transparent 60%);pointer-events:none}.card-heading,.section-title{display:flex;align-items:center;justify-content:space-between;gap:15px;position:relative}.card-heading h2,.section-title h2{font:700 21px Manrope,sans-serif;letter-spacing:-.7px;margin:5px 0 0}.live-label,.effect-count{font-size:9px;letter-spacing:1.3px;color:var(--mut)}.live-label i{background:#50d69b;margin-right:6px;box-shadow:0 0 10px #50d69b}.color-stage{display:flex;align-items:center;justify-content:center;gap:60px;padding:26px 0 20px;position:relative}.color-orbit{position:relative;width:250px;height:250px;flex:none;border-radius:50%;touch-action:none;cursor:crosshair;background:conic-gradient(#ff3158,#ffb52e,#eaff4a,#35e58d,#34d8e8,#3977ff,#a64aff,#f33cba,#ff3158);box-shadow:0 0 50px color-mix(in srgb,var(--accent) 20%,transparent),inset 0 0 0 1px rgba(255,255,255,.12);transition:filter .3s}.color-orbit:after{content:"";position:absolute;inset:12px;border-radius:50%;background:#0b0c12;box-shadow:inset 0 0 22px rgba(0,0,0,.8);pointer-events:none}.orbit-inner{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 98%,rgba(255,255,255,.7) 99%,transparent);opacity:.5;pointer-events:none}.knob{position:absolute;z-index:4;width:24px;height:24px;border:3px solid #fff;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(255,255,255,.14),0 0 22px var(--accent);pointer-events:none;transition:background .12s}.power-button{position:absolute;z-index:3;inset:28%;border:1px solid rgba(255,255,255,.1);border-radius:50%;background:radial-gradient(circle at 35% 25%,#242631,#101118 70%);box-shadow:0 10px 35px #000, inset 0 1px rgba(255,255,255,.1);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;transition:.25s}.power-button:active{transform:scale(.94)}.power-glyph{font-size:37px;line-height:1;color:var(--accent);text-shadow:0 0 22px var(--accent)}.power-caption{font-size:8px;letter-spacing:2px;color:#a4a5b0}.color-readout{display:flex;align-items:center;gap:12px;min-width:160px}.color-preview{width:35px;height:35px;border-radius:12px;background:var(--accent);box-shadow:0 0 24px color-mix(in srgb,var(--accent) 40%,transparent);border:1px solid rgba(255,255,255,.2)}.color-readout strong{display:block;font:700 15px Manrope}.color-readout small{font-size:8px;letter-spacing:1.4px;color:var(--mut)}.copy-color{margin-left:auto;background:transparent;border:1px solid var(--line);border-radius:9px;width:32px;height:32px;color:var(--mut)}.control-row{max-width:550px;margin:10px auto 0;position:relative}.label-line{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;color:#c7c8d0;font-size:12px}.label-line output{color:#fff;font-weight:700;font-variant-numeric:tabular-nums}.range{appearance:none;width:100%;height:22px;background:transparent;margin:0;cursor:pointer}.range::-webkit-slider-runnable-track{height:5px;border-radius:10px;background:linear-gradient(90deg,var(--accent),rgba(255,255,255,.13))}.range::-moz-range-track{height:5px;border-radius:10px;background:rgba(255,255,255,.13)}.range::-webkit-slider-thumb{appearance:none;width:18px;height:18px;margin-top:-6.5px;border:3px solid #fff;border-radius:50%;background:var(--accent);box-shadow:0 2px 9px #000}.range::-moz-range-thumb{width:13px;height:13px;border:3px solid #fff;border-radius:50%;background:var(--accent)}.preset-row{display:flex;justify-content:center;gap:9px;margin-top:15px}.chip{border:1px solid var(--line);border-radius:99px;background:rgba(255,255,255,.04);padding:8px 15px;font-size:11px;color:#d5d5dc;transition:.22s}.chip:hover,.chip.sel{background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.3);transform:translateY(-2px)}.section-block{margin-top:34px;animation:rise .7s both}.section-block:nth-of-type(3){animation-delay:.15s}.subtle-note{font-size:10px;color:var(--mut)}.scene-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}.scene-card{position:relative;overflow:hidden;min-height:130px;border:1px solid rgba(255,255,255,.1);border-radius:20px;text-align:left;padding:17px;background:#171820;display:flex;flex-direction:column;justify-content:flex-end;gap:3px;transition:transform .25s,border-color .25s}.scene-card:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 80% 10%,var(--scene),transparent 70%);opacity:.65;transition:opacity .3s}.scene-card>*{position:relative}.scene-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,.3)}.scene-icon{font-size:25px;margin-bottom:auto;color:var(--scene)}.scene-card strong{font:700 14px Manrope}.scene-card small{font-size:10px;color:#c1c1ca}.scene-sunset{--scene:#ff784f}.scene-ocean{--scene:#368dff}.scene-violet{--scene:#9b72ff}.scene-forest{--scene:#48d6a0}.compact-card{border-radius:24px;padding:23px 25px}.effect-list{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.effect-chip{border:1px solid var(--line);background:rgba(255,255,255,.035);padding:9px 13px;border-radius:12px;color:#c5c6cf;font-size:11px;transition:.2s}.effect-chip:hover,.effect-chip.sel{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 16%,transparent);color:white}.speed-panel{margin-top:18px;padding-top:15px;border-top:1px solid var(--line)}.favorites{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:18px}.swatch{width:39px;height:39px;border:2px solid rgba(255,255,255,.25);border-radius:50%;box-shadow:0 3px 12px #000;transition:transform .2s}.swatch:hover{transform:scale(1.12)}.swatch.add{background:rgba(255,255,255,.05);border:1px dashed #747582;color:#c4c5cf;font-size:21px}.utility-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.utility-card{border:1px solid var(--line);background:rgba(255,255,255,.035);border-radius:18px;padding:17px;display:flex;align-items:center;gap:13px;text-align:left;transition:.25s}.utility-card:hover{background:rgba(255,255,255,.08);transform:translateY(-2px)}.utility-icon{width:39px;height:39px;border-radius:13px;display:grid;place-items:center;background:rgba(255,255,255,.08);font-size:21px;color:var(--accent)}.utility-card strong,.utility-card small{display:block}.utility-card strong{font:600 12px Manrope}.utility-card small{font-size:10px;color:var(--mut);margin-top:3px}.utility-arrow{margin-left:auto;color:var(--mut)}.footer-note{text-align:center;color:#797b88;font-size:11px;letter-spacing:.3px;margin:40px 0 15px}.footer-note span{color:var(--accent)}.footer-note small{display:inline-block;margin-top:8px;font-size:8px;letter-spacing:1.8px}.modal-backdrop{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.65);backdrop-filter:blur(12px);display:grid;place-items:center;padding:20px;animation:fade .2s}.modal{width:min(100%,420px);padding:32px;border-radius:28px;position:relative}.modal-close{position:absolute;right:18px;top:14px;border:0;background:none;color:var(--muted);font-size:26px}.modal-symbol{font-size:34px;color:var(--accent);margin-bottom:15px}.modal h2{font:700 27px Manrope;letter-spacing:-1px;margin:8px 0}.modal p{color:var(--muted);font-size:13px}.primary-button,.secondary-button{width:100%;border-radius:13px;padding:14px;margin-top:9px}.primary-button{border:0;background:#f5f5f7;color:#111;font-weight:700}.primary-button span{float:right}.secondary-button{background:transparent;border:1px solid var(--line);color:#d3d3db}.compat-note{text-align:center;font-size:10px!important;margin:16px 0 0}.toast{position:fixed;z-index:30;bottom:calc(22px + env(safe-area-inset-bottom));left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#f3f3f6;color:#14151a;padding:11px 18px;border-radius:99px;font-size:12px;font-weight:600;box-shadow:0 8px 30px #0008;transition:.25s;white-space:nowrap}.toast.show{opacity:1;transform:translate(-50%,0)}body.off .color-orbit{filter:grayscale(.7);opacity:.55}body.off .power-glyph{color:#747783;text-shadow:none}@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}@keyframes fade{from{opacity:0}to{opacity:1}}@keyframes pulse{50%{opacity:.3}}@keyframes mark-spin{to{transform:rotate(360deg)}}@media(max-width:700px){.app-shell{padding:0 18px}.topbar{height:68px}.hero{padding:44px 0 25px}.hero h1{letter-spacing:-2px}.control-card{padding:22px 18px}.color-stage{gap:18px;flex-direction:column;padding:25px 0 18px}.color-orbit{width:min(68vw,250px);height:min(68vw,250px)}.color-readout{width:min(100%,250px)}.scene-grid{grid-template-columns:repeat(2,1fr)}.scene-card{min-height:115px}.compact-card{padding:20px 17px}.section-title h2{font-size:19px}.utility-grid{grid-template-columns:1fr}.subtle-note{max-width:120px;text-align:right}.live-label{font-size:8px}}@media(max-width:360px){.app-shell{padding:0 13px}.connection-pill{padding:7px 9px;font-size:10px}.icon-button{width:32px;height:32px}.hero h1{font-size:36px}.card-heading h2{font-size:19px}.chip{padding:7px 11px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* MRCRISTIAN COPYRIGHT — Lumen 3.0 feature layer */
+.mini-action{border:1px solid var(--line);background:rgba(255,255,255,.07);border-radius:99px;padding:8px 12px;font-size:11px;color:#eee;transition:.2s}.mini-action:hover{background:rgba(255,255,255,.15);transform:translateY(-1px)}.feature-copy{font-size:12px;color:var(--muted);line-height:1.65;margin:10px 0}.custom-scenes,.device-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:15px}.custom-scene,.device-item{min-height:76px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.035);padding:13px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;gap:8px;transition:.2s}.custom-scene:hover,.device-item:hover{transform:translateY(-2px);background:rgba(255,255,255,.075)}.scene-dot{width:22px;height:22px;border-radius:8px;box-shadow:0 0 20px currentColor}.custom-scene strong,.device-item strong{font:700 12px Manrope}.custom-scene small,.device-item small{font-size:10px;color:var(--muted)}.automation-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:15px}.automation-grid label,.stack-label{display:flex;flex-direction:column;gap:7px;color:#c8c9d1;font-size:11px}.automation-grid select,.automation-grid input,.text-input{width:100%;background:rgba(255,255,255,.055);border:1px solid var(--line);border-radius:12px;padding:12px;color:#fff;font:inherit;min-width:0}.automation-grid option{background:#171820}.stack-label{margin-top:12px}.action-row{display:flex;gap:9px;margin-top:12px}.primary-button.compact,.secondary-button.compact{width:auto;flex:1;margin:0;padding:11px 13px;font-size:11px}.music-visual{height:72px;border-radius:14px;background:rgba(255,255,255,.025);display:flex;align-items:center;justify-content:center;gap:6px;margin:14px 0;overflow:hidden}.music-visual i{display:block;width:5px;height:12%;border-radius:99px;background:var(--accent);box-shadow:0 0 14px var(--accent);transition:height .08s}.music-visual.active i{animation:music-idle .8s ease-in-out infinite alternate}.music-visual.active i:nth-child(2n){animation-delay:.2s}.music-visual.active i:nth-child(3n){animation-delay:.4s}@keyframes music-idle{to{height:75%}}.text-input{margin-top:8px}.device-item{min-height:88px}.device-item.active{border-color:var(--accent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--accent) 30%,transparent)}.device-actions{display:flex;gap:7px}.device-actions button{border:1px solid var(--line);border-radius:8px;background:rgba(255,255,255,.06);padding:6px 9px;font-size:10px}.device-actions button:disabled{opacity:.4}.footer-note{padding-bottom:20px}@media(max-width:480px){.automation-grid{grid-template-columns:1fr}.action-row{flex-direction:column}.primary-button.compact,.secondary-button.compact{width:100%}.custom-scenes,.device-list{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(prefers-reduced-motion:reduce){.music-visual.active i{animation:none}}
+
+:root{--mut:#898c9a}button.connection-pill{cursor:pointer}
+.btn{border:1px solid var(--line);background:rgba(255,255,255,.035);padding:8px 12px;border-radius:12px;font-size:11px}
+.btn.on{border-color:var(--accent);background:var(--accent);color:#000}
+.pad-row{display:grid;grid-template-columns:auto 3ch 1fr;gap:8px 10px;align-items:center;margin-top:16px}meter{width:100%;height:16px}
+.sticks{display:flex;gap:18px;justify-content:center;flex-wrap:wrap}canvas{max-width:100%;border-radius:14px;background:rgba(0,0,0,.3);display:block;margin:12px auto}
+pre{font-size:11px;color:var(--muted);white-space:pre-wrap}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;position:sticky;top:0;z-index:10;padding:12px 0;background:var(--bg)}
+#keyboard .row{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:6px}.key{min-width:34px;padding:8px 7px;border:1px solid var(--line);border-radius:8px;font-size:10px;text-align:center}
+.key.done{background:rgba(255,255,255,.18)}.key.on{background:var(--accent);color:#000}
+#pad{height:240px;border:1px dashed var(--line);border-radius:16px;display:grid;place-items:center;color:var(--muted);touch-action:none;user-select:none;margin-top:14px}
+#video{width:100%;max-width:420px;border-radius:14px;margin-top:12px}#test{position:fixed;inset:0;z-index:99;cursor:pointer}.text{color:#c5c6cf;line-height:1.7}.text a{color:var(--accent)}.intro{margin-top:20px}a.effect-chip{text-decoration:none}.home-grid .scene-card{cursor:pointer}
+#rawAxes{font-size:11px;color:var(--muted);margin:12px 0}
+</style></head><body>
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+<div class="app-shell">
+<header class="topbar"><span class="wordmark"><span class="brand-mark">✳</span><span>all<span class="brand-dot">.</span>test</span></span>
+<button class="connection-pill" id="status"><i class="status-dot"></i><span id="stxt">Non connesso</span></button></header>
+<main><section class="hero"><div class="eyebrow"><span class="eyebrow-line"></span> YOUR DEVICES, UNDER CONTROL</div><h1>Il tuo setup, <span>sotto controllo.</span></h1><p class="hero-copy">Prova i tuoi dispositivi direttamente dal browser, senza installare nulla.</p></section><nav class="tabs"><button class="chip sel" data-tab="home">Home</button><button class="chip" data-tab="gamepad">Gamepad</button><button class="chip" data-tab="tastiera">Tastiera</button><button class="chip" data-tab="mouse">Mouse</button><button class="chip" data-tab="monitor">Monitor</button><button class="chip" data-tab="audio">Audio</button><button class="chip" data-tab="connessioni">Connessioni</button><button class="chip" data-tab="hardware">Hardware</button><button class="chip" data-tab="privacy">Privacy</button><button class="chip" data-tab="contatti">Contatti</button></nav><div class="panel" id="p-home"><div class="scene-grid home-grid"><button class="scene-card" data-go="gamepad" style="--scene:#ff784f"><span class="scene-icon">◒</span><strong>Gamepad</strong><small>Stick, pulsanti e drift</small></button><button class="scene-card" data-go="tastiera" style="--scene:#368dff"><span class="scene-icon">⌨</span><strong>Tastiera</strong><small>Tasti e combinazioni</small></button><button class="scene-card" data-go="mouse" style="--scene:#9b72ff"><span class="scene-icon">◎</span><strong>Mouse</strong><small>Click, rotella, frequenza</small></button><button class="scene-card" data-go="monitor" style="--scene:#48d6a0"><span class="scene-icon">▭</span><strong>Monitor</strong><small>Schermo e pixel</small></button><button class="scene-card" data-go="audio" style="--scene:#ffb46b"><span class="scene-icon">♫</span><strong>Audio</strong><small>Casse, microfono, webcam</small></button><button class="scene-card" data-go="connessioni" style="--scene:#26c6da"><span class="scene-icon">⌁</span><strong>Connessioni</strong><small>Rete e periferiche</small></button><button class="scene-card" data-go="hardware" style="--scene:#ff3b6b"><span class="scene-icon">✳</span><strong>Hardware</strong><small>Report del dispositivo</small></button></div><section class="section-block glass-card compact-card"><div class="section-title"><div><span class="section-kicker">COME FUNZIONA</span><h2>Tre passaggi</h2></div></div><p class="text"><b>1.</b> Collega il dispositivo che vuoi provare.</p><p class="text"><b>2.</b> Apri la scheda corrispondente.</p><p class="text"><b>3.</b> Se il browser chiede un permesso, decidi tu se concederlo.</p><p class="text">Non devi installare nulla né registrarti. Per avere tutte le funzioni usa Chrome o Edge su computer.</p></section></div><div class="panel hidden" id="p-gamepad"><p class="text intro">Collega un controller e premi un pulsante: vedi ogni input in tempo reale, misuri il drift e provi la vibrazione. Il colore del LED si cambia solo sui controller PlayStation.</p><div style="margin-bottom:14px"><button class="primary-button" id="connect" style="max-width:280px">Attiva LED PlayStation <span>→</span></button></div>
+<section class="section-block glass-card compact-card"><div class="section-title"><div><span class="section-kicker">00 / MODELLO</span><h2 id="model">Nessun controller</h2></div></div>
+<p class="feature-copy" id="modelInfo">Collega il controller e premi un pulsante qualsiasi.</p><div class="effect-list" id="caps"></div></section>
+<section class="control-card glass-card"><div class="section-title"><div><span class="section-kicker">01 / COLORE</span><h2>Color studio</h2></div></div>
+<div class="color-stage"><div class="color-orbit" id="wheel"><div class="orbit-inner"></div><div class="knob" id="knob"></div>
+<button class="power-button" id="power" aria-label="Accendi o spegni il LED"><span class="power-glyph">⏻</span><span class="power-caption">LED</span></button></div>
+<div class="color-readout"><span class="color-preview"></span><div><strong id="hexValue"></strong><small>COLORE SELEZIONATO</small></div></div></div>
+<p class="feature-copy" id="diag" style="text-align:center">Diagnostica: collega il controller.</p><div class="control-row"><div class="label-line"><label for="br">Luminosità</label><output id="bv">100%</output></div><input class="range" type="range" id="br" min="5" max="100" value="100"></div></section>
+<section class="section-block"><div class="section-title"><div><span class="section-kicker">02 / ATMOSFERA</span><h2>Scene & moods</h2></div></div><div class="scene-grid"><button class="scene-card scene-sunset" data-color="#ff784f"><span class="scene-icon">◒</span><strong>Sunset</strong><small>Caldo · Relax</small></button><button class="scene-card scene-ocean" data-color="#368dff"><span class="scene-icon">≈</span><strong>Ocean</strong><small>Fresco · Focus</small></button><button class="scene-card scene-violet" data-color="#9b72ff"><span class="scene-icon">✧</span><strong>Dream</strong><small>Morbido · Soft</small></button><button class="scene-card scene-forest" data-color="#48d6a0"><span class="scene-icon">❋</span><strong>Nature</strong><small>Verde · Balance</small></button></div>
+<div class="effect-list"><button class="effect-chip" id="rainbow">Arcobaleno</button><button class="effect-chip" id="rumble">Prova vibrazione</button></div></section>
+<section class="section-block glass-card compact-card"><div class="section-title"><div><span class="section-kicker">03 / INPUT</span><h2>Pulsanti</h2></div></div><div class="effect-list" id="buttons"></div><div class="pad-row">L2 <span id="l2Txt">0</span><meter id="l2" max="255" value="0"></meter>R2 <span id="r2Txt">0</span><meter id="r2" max="255" value="0"></meter></div></section><section class="section-block glass-card compact-card"><div class="section-title"><div><span class="section-kicker">04 / DIAGNOSI</span><h2>Stick e drift</h2></div></div><p class="feature-copy">Grigio = valore grezzo, colorato = corretto. La correzione vale solo in questa pagina.</p>
+<div class="sticks"><div><canvas id="left" width="260" height="260"></canvas><pre id="leftTxt"></pre></div><div><canvas id="right" width="260" height="260"></canvas><pre id="rightTxt"></pre></div></div>
+<div class="label-line"><label for="dz">Zona morta</label><output><span id="dzVal">8</span>%</output></div><input class="range" type="range" id="dz" min="0" max="30" value="8">
+<div class="action-row"><button class="primary-button compact" id="drift">Test drift (3 s)</button><button class="secondary-button compact" id="center">Imposta centro</button><button class="secondary-button compact" id="reset">Azzera</button></div><pre id="driftTxt"></pre></section><section class="section-block glass-card compact-card"><div class="section-title"><div><span class="section-kicker">05 / TOUCH</span><h2>Touchpad</h2></div></div><canvas id="touch" width="384" height="188"></canvas></section><section class="section-block glass-card compact-card"><div class="section-title"><div><span class="section-kicker">06 / HARDWARE</span><h2>Sensori e batteria</h2></div></div><pre id="sensors">In attesa di dati...</pre></section><section class="section-block glass-card compact-card"><div class="section-title"><div><span class="section-kicker">07 / LA TUA PALETTE</span><h2>Preferiti</h2></div><span class="subtle-note">Tasto destro per rimuovere</span></div><div class="favorites" id="presets"></div></section><section class="section-block glass-card compact-card"><div class="section-title"><div><span class="section-kicker">AVANZATE</span><h2>Dati grezzi e circolarità</h2></div></div>
+<pre id="raw">Premi un pulsante sul controller.</pre><div class="effect-list" id="rawButtons"></div><div id="rawAxes"></div>
+<p class="feature-copy">Circolarità: ruota entrambi gli stick lungo il bordo, lentamente, per due o tre giri. Più l'errore è vicino a 0%, più il movimento è circolare.</p>
+<div class="sticks"><div><canvas id="circL" width="220" height="220"></canvas><pre id="circLt"></pre></div><div><canvas id="circR" width="220" height="220"></canvas><pre id="circRt"></pre></div></div>
+<div class="effect-list"><button class="effect-chip" id="circReset">Ricomincia</button></div></section></div><div class="panel hidden" id="p-tastiera"><p class="text intro">Premi i tasti per scoprire quali non rispondono e quanti ne riconosce insieme (utile per il ghosting).</p><section class="section-block glass-card compact-card"><div class="section-title"><div><span class="section-kicker">TASTIERA</span><h2>Test dei tasti</h2></div></div><p class="feature-copy">Premi i tasti: restano segnati quelli già provati. Fn e alcune scorciatoie di sistema non arrivano al browser.</p><div id="keyboard"></div><pre id="keyInfo">In attesa...</pre><div class="effect-list"><button class="effect-chip" id="keyReset">Azzera</button></div></section></div><div class="panel hidden" id="p-mouse"><p class="text intro">Prova pulsanti e rotella. I doppi click troppo ravvicinati possono indicare un interruttore usurato.</p><section class="section-block glass-card compact-card"><div class="section-title"><div><span class="section-kicker">MOUSE</span><h2>Pulsanti, rotella, frequenza</h2></div></div><div id="pad">Muovi, clicca e scorri qui dentro</div><pre id="mouseInfo">In attesa...</pre><div class="effect-list"><button class="effect-chip" id="mouseReset">Azzera</button></div></section></div><div class="panel hidden" id="p-monitor"><p class="text intro">Legge risoluzione, frequenza e profondità colore, e mostra colori pieni per cercare pixel bruciati.</p><section class="section-block glass-card compact-card"><div class="section-title"><div><span class="section-kicker">MONITOR</span><h2>Schermo</h2></div></div><pre id="screenInfo"></pre><p class="feature-copy">Test pixel: a schermo intero, clicca per cambiare colore ed Esc per uscire.</p><div class="effect-list"><button class="effect-chip" id="pixels">Test pixel bruciati</button><button class="effect-chip" id="hz">Misura di nuovo gli Hz</button></div></section></div><div class="panel hidden" id="p-audio"><p class="text intro">Controlla che destra e sinistra non siano invertite, ascolta lo sweep di frequenze e verifica microfono e webcam.</p><section class="section-block glass-card compact-card"><div class="section-title"><div><span class="section-kicker">CASSE</span><h2>Test audio</h2></div></div><p class="feature-copy">Abbassa il volume prima di iniziare, soprattutto con le cuffie.</p><div class="effect-list"><button class="effect-chip" id="spkL">Sinistra</button><button class="effect-chip" id="spkC">Centro</button><button class="effect-chip" id="spkR">Destra</button><button class="effect-chip" id="sweep">Sweep 50 Hz - 12 kHz</button><button class="effect-chip" id="spkStop">Stop</button></div><div class="label-line"><label for="vol">Volume</label><output id="volV">15%</output></div><input class="range" type="range" id="vol" min="1" max="60" value="15"></section><section class="section-block glass-card compact-card"><div class="section-title"><div><span class="section-kicker">MICROFONO E WEBCAM</span><h2>Ingressi</h2></div></div><p class="feature-copy">Il browser chiede il permesso. Niente viene registrato o inviato.</p><div class="effect-list"><button class="effect-chip" id="mic">Prova microfono</button><button class="effect-chip" id="cam">Prova webcam</button><button class="effect-chip" id="mediaStop">Ferma</button></div><meter id="level" max="1" value="0"></meter><video id="video" autoplay playsinline muted hidden></video><pre id="media"></pre></section></div><div class="panel hidden" id="p-connessioni"><p class="text intro">Mostra lo stato della rete, misura la latenza e identifica i dispositivi che scegli di autorizzare.</p><section class="section-block glass-card compact-card"><div class="section-title"><div><span class="section-kicker">RETE</span><h2>Collegamento</h2></div></div><pre id="net"></pre><p class="feature-copy">Il test di latenza contatta un server di Google.</p><div class="effect-list"><button class="effect-chip" id="ping">Misura latenza</button></div></section><section class="section-block glass-card compact-card"><div class="section-title"><div><span class="section-kicker">PERIFERICHE</span><h2>Dispositivi collegati</h2></div></div><p class="feature-copy">Il browser mostra solo i dispositivi che scegli tu nella finestra di autorizzazione.</p><div class="effect-list"><button class="effect-chip" id="usb">Aggiungi USB</button><button class="effect-chip" id="hid">Aggiungi HID</button><button class="effect-chip" id="serial">Aggiungi seriale</button><button class="effect-chip" id="bt">Cerca Bluetooth</button></div><pre id="devs"></pre></section></div><div class="panel hidden" id="p-hardware"><p class="text intro">Con il tuo consenso raccoglie le informazioni che il browser può leggere. Non sostituisce un programma di diagnostica: modello della CPU, temperature e dischi non sono accessibili.</p><section class="section-block glass-card compact-card"><div class="section-title"><div><span class="section-kicker">IINFO</span><h2>Info hardware</h2></div></div><div id="consent"><p class="feature-copy">Con il tuo consenso la pagina legge dal browser: sistema operativo, browser, processore (numero di thread), RAM approssimata, scheda video, schermo, batteria, spazio concesso al browser, lingua e fuso orario. I dati restano su questo dispositivo.</p><div class="effect-list"><button class="effect-chip" id="agree">Acconsento, leggi le info</button></div></div><pre id="hw"></pre><div id="hwActions" hidden><div class="effect-list"><button class="effect-chip" id="copyHw">Copia</button><button class="effect-chip" id="saveHw">Scarica .txt</button><button class="effect-chip" id="forget">Cancella</button></div></div></section></div><div class="panel hidden" id="p-privacy"><section class="section-block glass-card compact-card"><div class="section-title"><div><span class="section-kicker">PRIVACY</span><h2>Informativa sulla privacy</h2></div></div><p class="text"><i>Ultimo aggiornamento: 27 dicembre 2026</i></p><p class="text"><b>Titolare.</b> Robert Cristian Mocanu (MRCRISTIAN). Contatto: <a href="mailto:Mocanurobertcristian@gmail.com">Mocanurobertcristian@gmail.com</a></p><p class="text"><b>In breve.</b> Il sito non ha account, pubblicità, statistiche o cookie di profilazione, e il suo codice non invia al titolare i dati dei test.</p><p class="text"><b>Dati dei dispositivi.</b> Input di gamepad, tastiera e mouse, informazioni hardware, audio e video vengono elaborati nel browser e non sono registrati. Microfono, webcam e periferiche richiedono il tuo permesso. Il report hardware viene creato solo dopo il consenso; puoi cancellarlo con il pulsante apposito.</p><p class="text"><b>Memoria locale.</b> Il browser salva solo i colori preferiti del LED. Puoi eliminarli cancellando i dati del sito.</p><p class="text"><b>Servizi esterni.</b> I caratteri sono caricati da Google Fonts. Il test di latenza, solo se lo avvii, contatta un server di Google. In entrambi i casi Google riceve dati tecnici come il tuo indirizzo IP.</p><p class="text"><b>Hosting.</b> Se il sito è online, il fornitore di hosting può registrare dati tecnici di accesso (IP, data, browser) secondo la propria informativa.</p><p class="text"><b>Email.</b> Se scrivi al titolare, i dati del messaggio sono usati solo per risponderti.</p><p class="text"><b>I tuoi diritti.</b> Per il GDPR puoi chiedere accesso, rettifica, cancellazione, limitazione o opporti al trattamento scrivendo al contatto sopra, e presentare reclamo al Garante per la protezione dei dati personali.</p></section></div><div class="panel hidden" id="p-contatti"><section class="section-block glass-card compact-card"><div class="section-title"><div><span class="section-kicker">CONTATTI</span><h2>Robert Cristian Mocanu</h2></div></div><p class="text">MRCRISTIAN · Studente di Informatica e Telecomunicazioni, sviluppo di interfacce web.</p><div class="effect-list"><a class="effect-chip" href="mailto:Mocanurobertcristian@gmail.com" target="_blank" rel="noopener">Email</a><a class="effect-chip" href="https://mrcristian.vercel.app" target="_blank" rel="noopener">Portfolio</a><a class="effect-chip" href="https://github.com/mrcristian2009" target="_blank" rel="noopener">GitHub</a><a class="effect-chip" href="https://www.instagram.com/mcncrst" target="_blank" rel="noopener">Instagram</a></div></section></div><p class="footer-note">Designed for your atmosphere <span>✳</span><br><small>MRCRISTIAN COPYRIGHT</small></p></main></div><div class="toast" id="toast" role="status"></div>
+<script>function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('show'),2300)}
+function setStatus(txt,cls=''){document.getElementById('stxt').textContent=txt;document.getElementById('status').className='connection-pill '+cls}
+
+const $ = id => document.getElementById(id);
+const NAMES = ['Su','Giù','Sinistra','Destra','Quadrato','Croce','Cerchio','Triangolo',
+  'L1','R1','L2','R2','Share','Options','L3','R3','PS','Touchpad'];
+NAMES.forEach(n => {
+  const d = document.createElement('div');
+  d.className = 'btn'; d.textContent = n; d.id = 'b_' + n;
+  $('buttons').appendChild(d);
+});
+
+let isSense = false, ready = false, device = null, bluetooth = false, state = null, sampling = null;
+let color = [0,0,255], motors = [0,0], rainbowTimer = null;
+const offset = {left:[0,0], right:[0,0]};
+const trail = {left:[], right:[]};
+
+// ---------- Connessione ----------
+$('connect').onclick = $('status').onclick = async () => {
+  if (!navigator.hid) return setStatus('WebHID non supportato: usa Chrome o Edge su PC.');
+  try {
+    const [d] = await navigator.hid.requestDevice({filters:
+      [0x05c4, 0x09cc, 0x0ba0, 0x0ce6, 0x0df2].map(productId => ({vendorId:0x054c, productId}))});
+    if (!d) return;
+    if (device && device !== d) await device.close();
+    device = d;
+    if (!d.opened) await d.open();
+    bluetooth = (d.collections || []).some(c => (c.outputReports || []).some(r => r.reportId === 0x11 || r.reportId === 0x31));
+    isSense = [0x0ce6, 0x0df2].includes(d.productId);
+    d.oninputreport = onInput;
+    // In Bluetooth questa lettura attiva il report completo (touchpad, sensori)
+    try { await d.receiveFeatureReport(isSense ? 0x05 : 0x02); } catch (e) {}
+    setStatus('Connesso', 'on'); toast('Controller collegato'); ready = isSense; if (isSense) { state = null; send(); }
+  } catch (e) {
+    setStatus('Errore: ' + e.message + ' (chiudi Steam e DS4Windows)');
+  }
+};
+if (navigator.hid) navigator.hid.addEventListener('disconnect', e => {
+  if (e.device === device) { device = null; state = null; setStatus('Scollegato'); }
+});
+
+// ---------- Lettura ----------
+function onInput({reportId, data}) {
+  if (isSense) return; // gli input del DualSense arrivano dalla Gamepad API
+  let o;
+  if (reportId === 0x11) { bluetooth = true; o = 2; }
+  else if (reportId === 0x01) { o = 0; }
+  else return;
+
+  if (!ready) { ready = true; send(); }
+  const u = i => data.getUint8(o + i);
+  const s = i => data.getInt16(o + i, true);
+  const b1 = u(4), b2 = u(5), b3 = u(6), hat = b1 & 0x0f;
+  const pressed = [
+    [7,0,1].includes(hat), [3,4,5].includes(hat), [5,6,7].includes(hat), [1,2,3].includes(hat),
+    !!(b1&16), !!(b1&32), !!(b1&64), !!(b1&128),
+    !!(b2&1), !!(b2&2), !!(b2&4), !!(b2&8), !!(b2&16), !!(b2&32), !!(b2&64), !!(b2&128),
+    !!(b3&1), !!(b3&2)
+  ];
+  const axis = v => Math.max(-1, (v - 128) / 127);
+  state = {
+    left: [axis(u(0)), axis(u(1))],
+    right: [axis(u(2)), axis(u(3))],
+    l2: u(7), r2: u(8), pressed, extra: null
+  };
+  if (!(bluetooth && reportId === 0x01) && data.byteLength - o >= 42) {
+    const finger = i => (u(i) & 0x80) ? null :
+      [u(i+1) | ((u(i+2) & 0x0f) << 8), (u(i+2) >> 4) | (u(i+3) << 4)];
+    state.extra = {
+      gyro: [s(12), s(14), s(16)], acc: [s(18), s(20), s(22)],
+      battery: u(29) & 0x0f, cable: !!(u(29) & 0x10),
+      touch: [finger(34), finger(38)]
+    };
+  }
+  if (sampling) { sampling.left.push(state.left); sampling.right.push(state.right); }
+}
+
+// ---------- Correzione software ----------
+function correct(side, raw) {
+  const x = raw[0] - offset[side][0], y = raw[1] - offset[side][1];
+  const m = Math.hypot(x, y), dz = $('dz').value / 100;
+  if (m === 0 || m <= dz) return [0, 0];
+  const k = Math.min(1, (m - dz) / (1 - dz)) / m;
+  return [x * k, y * k];
+}
+
+// ---------- Disegno ----------
+function drawStick(side) {
+  const g = $(side).getContext('2d'), c = 130, r = 115;
+  const raw = state[side], fix = correct(side, raw);
+  const t = trail[side];
+  t.push(raw); if (t.length > 600) t.shift();
+
+  g.clearRect(0, 0, 260, 260);
+  g.strokeStyle = '#3a4150';
+  g.beginPath(); g.arc(c, c, r, 0, 7); g.moveTo(c-r, c); g.lineTo(c+r, c);
+  g.moveTo(c, c-r); g.lineTo(c, c+r); g.stroke();
+  g.strokeStyle = '#8a6d1f';
+  g.beginPath(); g.arc(c, c, r * $('dz').value / 100, 0, 7); g.stroke();
+  g.fillStyle = '#44506a';
+  t.forEach(p => g.fillRect(c + p[0]*r, c + p[1]*r, 2, 2));
+  const dot = (p, col, size) => {
+    g.fillStyle = col; g.beginPath(); g.arc(c + p[0]*r, c + p[1]*r, size, 0, 7); g.fill();
+  };
+  dot(raw, '#9aa0ad', 7);
+  dot(fix, getComputedStyle(document.documentElement).getPropertyValue('--accent'), 4);
+  $(side + 'Txt').textContent =
+    `${side === 'left' ? 'SINISTRO' : 'DESTRO'}\ngrezzo  X ${raw[0].toFixed(3)}  Y ${raw[1].toFixed(3)}\n` +
+    `corretto X ${fix[0].toFixed(3)}  Y ${fix[1].toFixed(3)}`;
+}
+
+const MAP = [12,13,14,15,2,0,1,3,4,5,6,7,8,9,10,11,16,17];
+const getPad = () => Array.from(navigator.getGamepads ? navigator.getGamepads() : []).find(p => p && p.connected);
+const MODELS = {'054c:05c4':'DualShock 4 (prima versione)','054c:09cc':'DualShock 4 (seconda versione)','054c:0ba0':'Adattatore wireless DualShock 4',
+  '054c:0ce6':'DualSense (PS5)','054c:0df2':'DualSense Edge','057e:2009':'Nintendo Switch Pro','057e:2006':'Joy-Con sinistro','057e:2007':'Joy-Con destro'};
+const BRANDS = {'045e':'Controller Microsoft / Xbox','054c':'Controller Sony','057e':'Controller Nintendo','2dc8':'Controller 8BitDo','046d':'Controller Logitech','28de':'Controller Valve'};
+let lastInfo = '';
+function describe(pad) {
+  let name = 'Nessun controller', info = 'Collega il controller e premi un pulsante qualsiasi.', caps = [];
+  const sony = device && (isSense || state && !state.fromPad);
+  if (pad || device) {
+    const m = pad && (pad.id.match(/Vendor: (\w{4}) Product: (\w{4})/i) || pad.id.match(/^(\w{4})-(\w{4})-/));
+    const hex = n => n.toString(16).padStart(4,'0');
+    const v = device ? '054c' : m ? m[1].toLowerCase() : '', pr = device ? hex(device.productId) : m ? m[2].toLowerCase() : '';
+    name = MODELS[v+':'+pr] || BRANDS[v] || (pad && /xinput|xbox/i.test(pad.id) ? 'Controller Xbox o compatibile (XInput)' : 'Controller generico');
+    info = pad ? `${pad.id} · ${pad.buttons.length} pulsanti, ${pad.axes.length} assi` + (pad.mapping === 'standard' ? '' : ' · mappatura non standard: i nomi dei pulsanti possono non corrispondere') : device.productName;
+    const rumble = sony || !!(pad && pad.vibrationActuator);
+    caps = [['Pulsanti e stick', true], ['Test drift', true], ['Vibrazione', rumble], ['Colore LED', !!device], ['Touchpad e sensori', !!(state && state.extra)]];
+  }
+  const key = name + info + JSON.stringify(caps);
+  if (key === lastInfo) return;
+  lastInfo = key;
+  $('model').textContent = name; $('modelInfo').textContent = info;
+  $('caps').innerHTML = caps.map(([n, ok]) => `<span class="btn${ok ? ' on' : ''}">${ok ? '✓' : '✕'} ${n}</span>`).join('');
+}
+function readPad(pad) {
+  const ax = i => pad.axes[i] || 0, bt = i => pad.buttons[i] || {pressed:false, value:0};
+  state = {fromPad:true, extra:null, left:[ax(0), ax(1)], right:[ax(2), ax(3)],
+    l2: Math.round(bt(6).value*255), r2: Math.round(bt(7).value*255), pressed: MAP.map(i => bt(i).pressed)};
+  if (sampling) { sampling.left.push(state.left); sampling.right.push(state.right); }
+}
+function frame() {
+  const pad = getPad();
+  const hidDS4 = device && !isSense && state && !state.fromPad;
+  if (!hidDS4) {
+    if (pad) readPad(pad); else state = null;
+  }
+  describe(pad);
+  if (state) {
+    drawStick('left'); drawStick('right');
+    NAMES.forEach((n, i) => $('b_' + n).classList.toggle('on', state.pressed[i]));
+    for (const k of ['l2','r2']) { $(k).value = state[k]; $(k + 'Txt').textContent = state[k]; }
+    const e = state.extra, g = $('touch').getContext('2d');
+    g.clearRect(0, 0, 384, 188);
+    if (!e) $('sensors').textContent = 'Non disponibili per questo collegamento.';
+    if (e) {
+      g.fillStyle = getComputedStyle(document.documentElement).getPropertyValue('--accent');
+      e.touch.forEach(p => { if (p) { g.beginPath(); g.arc(p[0]/5, p[1]/5, 9, 0, 7); g.fill(); } });
+      // Con cavo la scala arriva a 11 (carica completa), senza cavo a 8 circa
+      const pct = Math.min(100, Math.round(e.battery / (e.cable ? 11 : 8) * 100));
+      $('sensors').textContent =
+        `Connessione: ${bluetooth ? 'Bluetooth' : 'USB'}\n` +
+        `Batteria: circa ${pct}%${e.cable ? ' (cavo collegato)' : ''}\n` +
+        `Giroscopio: ${e.gyro.join('  ')}\nAccelerometro: ${e.acc.join('  ')}`;
+    }
+  }
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+
+// ---------- Drift ----------
+$('drift').onclick = () => {
+  if (!state) return $('driftTxt').textContent = 'Prima collega il controller.';
+  if (sampling) return;
+  sampling = {left:[], right:[]};
+  $('driftTxt').textContent = 'Misuro... non toccare niente.';
+  setTimeout(() => {
+    $('driftTxt').textContent = ['left','right'].map(side => {
+      const a = sampling[side], name = side === 'left' ? 'Sinistro' : 'Destro';
+      if (!a.length) return `${name}: nessun dato ricevuto`;
+      const max = Math.max(...a.map(p => Math.hypot(...p))) * 100;
+      const verdict = max < 5 ? 'ok' : max < 10 ? 'leggero drift' : 'drift evidente';
+      return `${name}: scostamento massimo ${max.toFixed(1)}% -> ${verdict} ` +
+             `(zona morta consigliata ${Math.ceil(max) + 2}%)`;
+    }).join('\n');
+    sampling = null;
+  }, 3000);
+};
+$('center').onclick = () => {
+  if (!state) return;
+  for (const side of ['left','right']) {
+    if (Math.hypot(...state[side]) > 0.3)
+      return $('driftTxt').textContent = 'Lascia gli stick fermi al centro e riprova.';
+  }
+  offset.left = [...state.left]; offset.right = [...state.right];
+  $('driftTxt').textContent = 'Centro salvato (vale solo in questa pagina).';
+};
+$('reset').onclick = () => {
+  offset.left = [0,0]; offset.right = [0,0];
+  trail.left = []; trail.right = []; $('driftTxt').textContent = '';
+};
+$('dz').oninput = () => $('dzVal').textContent = $('dz').value;
+
+// ---------- LED e vibrazione ----------
+function crc32(bytes) {
+  let c = 0xffffffff;
+  for (const b of bytes) {
+    c ^= b;
+    for (let i = 0; i < 8; i++) c = (c >>> 1) ^ (0xedb88320 & -(c & 1));
+  }
+  return (~c) >>> 0;
+}
+
+function diag(result) {
+  const t = `${device.productName} (ID ${device.productId.toString(16).padStart(4,'0')}) · ${bluetooth ? 'Bluetooth' : 'USB'} · RGB ${color.join(',')} · ${result}`;
+  if (document.getElementById('diag').textContent !== t) document.getElementById('diag').textContent = t;
+}
+async function send() {
+  if (!device || !ready) return;
+  if (isSense) {
+    const c = new Uint8Array(47);
+    c[0] = 0x03; c[1] = 0x04; c[2] = motors[0]; c[3] = motors[1];
+    c[38] = 0x02; c[41] = 0x02; c.set(color, 44);
+    try {
+      if (!bluetooth) await device.sendReport(0x02, c);
+      else {
+        const buf = new Uint8Array(77);
+        buf[1] = 0x10; buf.set(c, 2);
+        new DataView(buf.buffer).setUint32(73, crc32([0xa2, 0x31, ...buf.slice(0, 73)]), true);
+        await device.sendReport(0x31, buf);
+      }
+      diag('comando inviato');
+    } catch (e) { diag('invio FALLITO: ' + e.message); }
+    return;
+  }
+  // flag (colore + vibrazione + lampeggio), 2 byte, motore destro, sinistro, R, G, B
+  const common = [0x07, 0x04, 0x00, motors[0], motors[1], ...color, 0, 0];
+  try {
+    if (!bluetooth) {
+      const buf = new Uint8Array(31);
+      buf.set(common);
+      await device.sendReport(0x05, buf);
+    } else {
+      const buf = new Uint8Array(77);
+      buf.set([0xc0, 0x00]);
+      buf.set(common, 2);
+      const crc = crc32([0xa2, 0x11, ...buf.slice(0, 73)]);
+      new DataView(buf.buffer).setUint32(73, crc, true);
+      await device.sendReport(0x11, buf);
+    }
+    diag('comando inviato');
+  } catch (e) {
+    diag('invio FALLITO: ' + e.message);
+    setStatus('Invio fallito: ' + e.message);
+  }
+}
+
+let hue = 240, sat = 1, level = 1, lit = true, base = '#0000ff';
+const hsv = (h,s) => [5,3,1].map(n => { const k=(n+h/60)%6; return Math.round(255*(1-s*Math.max(0,Math.min(k,4-k,1)))); });
+const toHex = c => '#' + c.map(v => v.toString(16).padStart(2,'0')).join('').toUpperCase();
+function apply() {
+  const rgb = [1,3,5].map(i => parseInt(base.slice(i,i+2),16));
+  color = rgb.map(v => Math.round(v * (lit ? level : 0)));
+  document.documentElement.style.setProperty('--accent', base);
+  $('hexValue').textContent = base.toUpperCase();
+  document.body.classList.toggle('off', !lit);
+  const a = (hue-90)*Math.PI/180, R = $('wheel').clientWidth/2;
+  $('knob').style.left = R + R*.83*Math.cos(a) - 12 + 'px';
+  $('knob').style.top = R + R*.83*Math.sin(a) - 12 + 'px';
+  send();
+}
+function setColor(hex) {
+  const [r,g,b] = [1,3,5].map(i => parseInt(hex.slice(i,i+2),16)/255);
+  const max = Math.max(r,g,b), d = max - Math.min(r,g,b);
+  if (d) hue = ((max===r ? (g-b)/d : max===g ? (b-r)/d+2 : (r-g)/d+4)*60 + 360) % 360;
+  sat = max ? d/max : 0; base = hex; lit = true; apply();
+}
+function stopRainbow() { clearInterval(rainbowTimer); rainbowTimer = null; $('rainbow').classList.remove('sel'); }
+function pick(e) {
+  const b = $('wheel').getBoundingClientRect();
+  hue = (Math.atan2(e.clientY-b.top-b.height/2, e.clientX-b.left-b.width/2)*180/Math.PI + 450) % 360;
+  stopRainbow(); sat = 1; base = toHex(hsv(hue,sat)); lit = true; apply();
+}
+let dragging = false;
+$('wheel').onpointerdown = e => { if (e.target.closest('.power-button')) return; dragging = true; $('wheel').setPointerCapture(e.pointerId); pick(e); };
+$('wheel').onpointermove = e => { if (dragging) pick(e); };
+$('wheel').onlostpointercapture = $('wheel').onpointerup = () => dragging = false;
+$('power').onclick = () => { stopRainbow(); lit = !lit; apply(); };
+$('br').oninput = e => { level = e.target.value/100; $('bv').textContent = e.target.value + '%'; apply(); };
+document.querySelectorAll('[data-color]').forEach(b => b.onclick = () => { stopRainbow(); setColor(b.dataset.color); });
+$('rainbow').onclick = () => {
+  if (rainbowTimer) return stopRainbow();
+  $('rainbow').classList.add('sel'); lit = true;
+  rainbowTimer = setInterval(() => { hue = (hue+6)%360; sat = 1; base = toHex(hsv(hue,1)); apply(); }, 50);
+};
+let favs = ['#FF3B6B','#8067FF','#26C6DA'];
+try { favs = JSON.parse(localStorage.getItem('ds4:favs')) || favs; } catch {}
+function renderFavs() {
+  $('presets').innerHTML = '';
+  favs.forEach(hex => {
+    const b = document.createElement('button'); b.className = 'swatch'; b.style.background = hex; b.title = hex;
+    b.onclick = () => { stopRainbow(); setColor(hex); };
+    b.oncontextmenu = e => { e.preventDefault(); favs = favs.filter(f => f !== hex); saveFavs(); };
+    $('presets').appendChild(b);
+  });
+  const add = document.createElement('button'); add.className = 'swatch add'; add.textContent = '+';
+  add.onclick = () => { if (!favs.includes(base.toUpperCase()) && favs.length < 12) { favs.push(base.toUpperCase()); saveFavs(); } };
+  $('presets').appendChild(add);
+}
+function saveFavs() { try { localStorage.setItem('ds4:favs', JSON.stringify(favs)); } catch {} renderFavs(); }
+renderFavs(); apply(); window.addEventListener('resize', apply);
+$('rumble').onclick = () => {
+  if (!device) {
+    const act = getPad()?.vibrationActuator;
+    if (!act) return toast('Vibrazione non disponibile');
+    return act.playEffect('dual-rumble', {duration:500, strongMagnitude:0.6, weakMagnitude:0.6});
+  }
+  motors = [120, 120]; send();
+  setTimeout(() => { motors = [0, 0]; send(); }, 500);
+};
+</script>
+<script>
+(() => {
+const $ = id => document.getElementById(id);
+const on = (id, fn) => $(id).addEventListener('click', fn);
+let tab = 'home';
+document.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => {
+  tab = b.dataset.tab;
+  document.querySelectorAll('[data-tab]').forEach(x => x.classList.toggle('sel', x === b));
+  document.querySelectorAll('.panel').forEach(p => p.classList.toggle('hidden', p.id !== 'p-' + tab));
+  if (tab !== 'audio') { stopSound(); stopMedia(); }
+  window.dispatchEvent(new Event('resize'));
+  history.replaceState(null, '', '#' + tab);
+});
+const open_ = name => document.querySelector(`[data-tab="${name}"]`)?.click();
+document.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { open_(b.dataset.go); document.querySelector('.tabs').scrollIntoView(); });
+setTimeout(() => open_(location.hash.slice(1)));
+
+// Tastiera
+const ROWS = ['Escape F1 F2 F3 F4 F5 F6 F7 F8 F9 F10 F11 F12 PrintScreen ScrollLock Pause', 'Backquote Digit1 Digit2 Digit3 Digit4 Digit5 Digit6 Digit7 Digit8 Digit9 Digit0 Minus Equal Backspace Insert Home PageUp', 'Tab KeyQ KeyW KeyE KeyR KeyT KeyY KeyU KeyI KeyO KeyP BracketLeft BracketRight Enter Delete End PageDown', 'CapsLock KeyA KeyS KeyD KeyF KeyG KeyH KeyJ KeyK KeyL Semicolon Quote Backslash', 'ShiftLeft IntlBackslash KeyZ KeyX KeyC KeyV KeyB KeyN KeyM Comma Period Slash ShiftRight ArrowUp', 'ControlLeft MetaLeft AltLeft Space AltRight ContextMenu ControlRight ArrowLeft ArrowDown ArrowRight', 'NumLock NumpadDivide NumpadMultiply NumpadSubtract Numpad7 Numpad8 Numpad9 NumpadAdd Numpad4 Numpad5 Numpad6 Numpad1 Numpad2 Numpad3 Numpad0 NumpadDecimal NumpadEnter'];
+const label = c => c.replace(/^(Key|Digit)/, '').replace('Numpad', 'N ').replace('Arrow', '');
+ROWS.forEach(r => {
+  const row = document.createElement('div'); row.className = 'row';
+  r.split(' ').forEach(code => { const k = document.createElement('span'); k.className = 'key'; k.dataset.code = code; k.textContent = label(code); row.appendChild(k); });
+  $('keyboard').appendChild(row);
+});
+const held = new Set(); let maxHeld = 0;
+const keyEl = c => document.querySelector(`[data-code="${c}"]`);
+addEventListener('keydown', e => {
+  if (tab !== 'tastiera') return;
+  e.preventDefault(); held.add(e.code); maxHeld = Math.max(maxHeld, held.size);
+  keyEl(e.code)?.classList.add('on', 'done');
+  $('keyInfo').textContent = `Tasto: ${e.key}\nCodice: ${e.code}\nPremuti insieme: ${held.size} (massimo ${maxHeld})\nTasti provati: ${document.querySelectorAll('.key.done').length}`;
+});
+addEventListener('keyup', e => { held.delete(e.code); keyEl(e.code)?.classList.remove('on'); if (e.code === 'PrintScreen') keyEl(e.code)?.classList.add('done'); });
+addEventListener('blur', () => { held.clear(); document.querySelectorAll('.key.on').forEach(k => k.classList.remove('on')); });
+on('keyReset', () => { held.clear(); maxHeld = 0; document.querySelectorAll('.key').forEach(k => k.classList.remove('on', 'done')); $('keyInfo').textContent = 'In attesa...'; });
+
+// Mouse
+let m, times = [];
+const resetMouse = () => { m = {x:0, y:0, last:'-', wheel:0, clicks:0, doubles:0, hz:0, up:{}}; times = []; $('mouseInfo').textContent = 'In attesa...'; };
+const BTN = ['sinistro','centrale','destro','indietro','avanti'];
+const showMouse = () => $('mouseInfo').textContent = `Posizione: ${m.x}, ${m.y}\nUltimo pulsante: ${m.last}\nClick: ${m.clicks}\nDoppi click sospetti (<80 ms): ${m.doubles}\nRotella: ${m.wheel}\nFrequenza massima stimata: ${m.hz} Hz`;
+resetMouse(); on('mouseReset', resetMouse);
+const pad = $('pad');
+pad.addEventListener('pointerdown', e => { e.preventDefault(); m.clicks++; m.last = BTN[e.button] || e.button;
+  if (e.timeStamp - (m.up[e.button] ?? -1e9) < 80) m.doubles++; showMouse(); });
+pad.addEventListener('pointerup', e => { e.preventDefault(); m.up[e.button] = e.timeStamp; });
+['contextmenu','auxclick','mousedown','mouseup'].forEach(n => pad.addEventListener(n, e => e.preventDefault()));
+pad.addEventListener('pointermove', e => {
+  m.x = Math.round(e.offsetX); m.y = Math.round(e.offsetY);
+  (e.getCoalescedEvents?.() || [e]).forEach(c => times.push(c.timeStamp));
+  const now = times[times.length-1]; times = times.filter(t => now - t <= 1000);
+  m.hz = Math.max(m.hz, times.length); showMouse();
+});
+pad.addEventListener('wheel', e => { e.preventDefault(); m.wheel += Math.sign(e.deltaY); showMouse(); }, {passive:false});
+
+// Monitor
+let hz = 0;
+function measureHz() {
+  const t = []; const step = n => { t.push(n); if (t.length < 90) return requestAnimationFrame(step);
+    const d = t.slice(1).map((v,i) => v - t[i]).sort((a,b) => a-b); hz = Math.round(1000 / d[d.length >> 1]); showScreen(); };
+  requestAnimationFrame(step);
+}
+const screenText = () => `Risoluzione stimata: ${Math.round(screen.width*devicePixelRatio)} x ${Math.round(screen.height*devicePixelRatio)}\nScala (incluso zoom): ${devicePixelRatio}\nFrequenza misurata: ${hz || '...'} Hz\nProfondità colore: ${screen.colorDepth} bit\nHDR: ${matchMedia('(dynamic-range: high)').matches ? 'sì' : 'non rilevato'}\nGamma P3: ${matchMedia('(color-gamut: p3)').matches ? 'sì' : 'no'}`;
+const showScreen = () => $('screenInfo').textContent = screenText();
+showScreen(); measureHz(); on('hz', measureHz); addEventListener('resize', showScreen);
+on('pixels', async () => {
+  const colors = ['#f00','#0f0','#00f','#fff','#000']; let i = 0;
+  const d = document.createElement('div'); d.id = 'test'; d.style.background = colors[0]; document.body.appendChild(d);
+  d.onclick = () => d.style.background = colors[++i % colors.length];
+  const end = () => { d.remove(); document.removeEventListener('fullscreenchange', change); removeEventListener('keydown', esc); };
+  const change = () => { if (!document.fullscreenElement) end(); };
+  const esc = e => { if (e.key === 'Escape') end(); };
+  addEventListener('keydown', esc);
+  try { await d.requestFullscreen(); document.addEventListener('fullscreenchange', change); } catch {}
+});
+
+// Audio
+let ctx, osc;
+function stopSound() { try { osc?.stop(); } catch {} osc = null; }
+function play(pan, from, to, secs) {
+  stopSound(); ctx ||= new AudioContext(); ctx.resume();
+  const gain = ctx.createGain(), p = ctx.createStereoPanner(), t = ctx.currentTime;
+  osc = ctx.createOscillator(); osc.frequency.setValueAtTime(from, t); osc.frequency.exponentialRampToValueAtTime(to, t + secs);
+  gain.gain.value = $('vol').value / 100; p.pan.value = pan;
+  osc.connect(gain).connect(p).connect(ctx.destination); osc.start(); osc.stop(t + secs);
+}
+on('spkL', () => play(-1,440,440,1.5)); on('spkC', () => play(0,440,440,1.5)); on('spkR', () => play(1,440,440,1.5));
+on('sweep', () => play(0,50,12000,8)); on('spkStop', stopSound);
+$('vol').oninput = e => { $('volV').textContent = e.target.value + '%'; stopSound(); };
+let stream, meterCtx, raf, run = 0;
+function stopMedia() { run++; cancelAnimationFrame(raf); stream?.getTracks().forEach(t => t.stop()); meterCtx?.close(); stream = meterCtx = null; $('video').hidden = true; $('level').value = 0; }
+async function media(kind) {
+  stopMedia(); const mine = run;
+  try {
+    const s = await navigator.mediaDevices.getUserMedia(kind);
+    if (mine !== run) return s.getTracks().forEach(t => t.stop());
+    stream = s;
+    if (kind.video) { $('video').srcObject = s; $('video').hidden = false; }
+    else {
+      meterCtx = new AudioContext(); const an = meterCtx.createAnalyser(); meterCtx.createMediaStreamSource(s).connect(an);
+      const data = new Uint8Array(an.fftSize);
+      const tick = () => { an.getByteTimeDomainData(data); $('level').value = Math.min(1, Math.max(...data.map(v => Math.abs(v-128))) / 100); raf = requestAnimationFrame(tick); };
+      tick();
+    }
+    const list = await navigator.mediaDevices.enumerateDevices();
+    $('media').textContent = list.map(d => `${d.kind}: ${d.label || '(nome non disponibile)'}`).join('\n');
+  } catch (e) { $('media').textContent = 'Non disponibile: ' + e.message; }
+}
+on('mic', () => media({audio:true})); on('cam', () => media({video:true})); on('mediaStop', stopMedia);
+addEventListener('pagehide', stopMedia);
+
+// Connessioni
+let latency = '';
+function showNet() {
+  const c = navigator.connection;
+  $('net').textContent = `Online: ${navigator.onLine ? 'sì' : 'no'}` + (c ? `\nQualità stimata: ${c.effectiveType}\nDownload stimato: ${c.downlink} Mbit/s (con tetto)\nRTT stimato: ${c.rtt} ms` : '\nDettagli non disponibili in questo browser') + latency;
+}
+showNet(); addEventListener('online', showNet); addEventListener('offline', showNet);
+on('ping', async () => {
+  const t = performance.now();
+  try { await fetch('https://www.gstatic.com/generate_204', {mode:'no-cors', cache:'no-store'}); latency = `\nLatenza misurata: ${Math.round(performance.now()-t)} ms`; }
+  catch { latency = '\nLatenza: test fallito'; }
+  showNet();
+});
+const found = [];
+async function add(kind, fn) {
+  try { const list = await fn(); list.forEach(d => found.push(`${kind}: ${d}`)); $('devs').textContent = found.join('\n') || 'Nessun dispositivo scelto.'; }
+  catch (e) { $('devs').textContent = [...found, `${kind}: non disponibile o annullato`].join('\n'); }
+}
+const ids = (v,p) => `${(v||0).toString(16).padStart(4,'0')}:${(p||0).toString(16).padStart(4,'0')}`;
+on('usb', () => add('USB', async () => { const d = await navigator.usb.requestDevice({filters:[]}); return [`${d.productName || 'dispositivo'} (${ids(d.vendorId,d.productId)})`]; }));
+on('hid', () => add('HID', async () => (await navigator.hid.requestDevice({filters:[]})).map(d => `${d.productName} (${ids(d.vendorId,d.productId)})`)));
+on('serial', () => add('Seriale', async () => { const i = (await navigator.serial.requestPort()).getInfo(); return [`porta (${ids(i.usbVendorId,i.usbProductId)})`]; }));
+on('bt', () => add('Bluetooth', async () => [(await navigator.bluetooth.requestDevice({acceptAllDevices:true})).name || 'senza nome']));
+
+// Info hardware (solo dopo il consenso)
+function gpu() {
+  const g = document.createElement('canvas').getContext('webgl'); if (!g) return 'non disponibile';
+  const x = g.getExtension('WEBGL_debug_renderer_info');
+  return g.getParameter(x ? x.UNMASKED_RENDERER_WEBGL : g.RENDERER);
+}
+on('agree', async () => {
+  const lines = [`Report all.test - ${new Date().toLocaleString('it-IT')}`, ''];
+  const add = (k,v) => lines.push(`${k}: ${v ?? 'non disponibile'}`);
+  let u; try { u = await navigator.userAgentData?.getHighEntropyValues(['platformVersion','architecture','bitness','model']); } catch {}
+  add('Sistema', u ? `${u.platform} (versione riportata ${u.platformVersion})` : navigator.platform);
+  if (u) { add('Architettura', `${u.architecture || '?'} ${u.bitness || ''} bit`); if (u.model) add('Modello', u.model); }
+  add('Browser', navigator.userAgentData?.brands.filter(b => !/not/i.test(b.brand)).map(b => `${b.brand} ${b.version}`).join(', ') || navigator.userAgent);
+  add('CPU (thread logici)', navigator.hardwareConcurrency);
+  add('RAM (approssimata, con tetto)', navigator.deviceMemory ? navigator.deviceMemory + ' GB' : null);
+  add('Scheda video', gpu());
+  lines.push(screenText());
+  try { const b = await navigator.getBattery(); add('Batteria', `${Math.round(b.level*100)}% ${b.charging ? '(in carica o collegata)' : ''}`); } catch { add('Batteria', null); }
+  try { const q = await navigator.storage.estimate(); add('Spazio concesso al browser', (q.quota/1e9).toFixed(1) + ' GB (non è la dimensione del disco)'); } catch {}
+  add('Lingua', navigator.language); add('Fuso orario', Intl.DateTimeFormat().resolvedOptions().timeZone);
+  $('hw').textContent = lines.join('\n'); $('consent').hidden = true; $('hwActions').hidden = false;
+});
+on('copyHw', async () => { try { await navigator.clipboard.writeText($('hw').textContent); toast('Copiato'); } catch { toast('Copia non riuscita'); } });
+on('saveHw', () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([$('hw').textContent], {type:'text/plain'})); a.download = 'info-hardware.txt'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); });
+on('forget', () => { $('hw').textContent = ''; $('consent').hidden = false; $('hwActions').hidden = true; });
+})();
+</script><script>
+(() => {
+const $ = id => document.getElementById(id);
+const bins = {L: new Array(72).fill(0), R: new Array(72).fill(0)};
+let last = 0, stamps = [], count = -1;
+$('circReset').onclick = () => { bins.L.fill(0); bins.R.fill(0); };
+function circle(side, x, y) {
+  const b = bins[side], r = Math.hypot(x, y);
+  if (r > 0.6) { const i = Math.floor((Math.atan2(y, x) + Math.PI) / (2*Math.PI) * 72) % 72; b[i] = Math.max(b[i], r); }
+  const g = $('circ' + side).getContext('2d'), c = 110, R = 85;
+  const accent = getComputedStyle(document.documentElement).getPropertyValue('--accent');
+  g.clearRect(0, 0, 220, 220); g.strokeStyle = '#3a4150'; g.beginPath(); g.arc(c, c, R, 0, 7); g.stroke();
+  g.strokeStyle = accent; g.beginPath();
+  b.forEach((v, i) => { const a = (i + .5) / 72 * 2*Math.PI - Math.PI; if (v) { g.moveTo(c, c); g.lineTo(c + Math.cos(a)*v*R, c + Math.sin(a)*v*R); } });
+  g.stroke();
+  g.fillStyle = '#fff'; g.beginPath(); g.arc(c + x*R, c + y*R, 4, 0, 7); g.fill();
+  const done = b.filter(Boolean), cover = Math.round(done.length / 72 * 100);
+  $('circ' + side + 't').textContent = `${side === 'L' ? 'Sinistro' : 'Destro'}\nCopertura ${cover}%\n` +
+    (cover >= 90 ? `Errore medio ${(done.reduce((t, v) => t + Math.abs(v - 1), 0) / done.length * 100).toFixed(1)}%` : 'Continua a ruotare');
+}
+function loop() {
+  requestAnimationFrame(loop);
+  if ($('p-gamepad').classList.contains('hidden')) return;
+  const p = Array.from(navigator.getGamepads?.() || []).find(x => x && x.connected);
+  if (!p) return;
+  if (p.timestamp !== last) { last = p.timestamp; stamps.push(performance.now()); }
+  stamps = stamps.filter(t => performance.now() - t < 1000);
+  $('raw').textContent = `Indice: ${p.index}\nID: ${p.id}\nMappatura: ${p.mapping || 'non standard'}\nTimestamp: ${Math.round(p.timestamp)}\nAggiornamenti al secondo (limitati dal browser): ${stamps.length}`;
+  if (count !== p.buttons.length) { count = p.buttons.length; $('rawButtons').innerHTML = '<span class="btn"></span>'.repeat(count); }
+  p.buttons.forEach((b, i) => { const e = $('rawButtons').children[i]; e.textContent = `B${i} ${b.value.toFixed(2)}`; e.classList.toggle('on', b.pressed); });
+  $('rawAxes').textContent = p.axes.map((v, i) => `AXIS ${i}: ${v.toFixed(4)}`).join('   ');
+  circle('L', p.axes[0] || 0, p.axes[1] || 0); circle('R', p.axes[2] || 0, p.axes[3] || 0);
+}
+loop();
+})();
+</script></body></html>
