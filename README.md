@@ -1,4 +1,4 @@
-# all.test
+# any.test
 
 Prova i tuoi dispositivi dal browser, senza installare nulla. Un progetto di MRCRISTIAN.
 
